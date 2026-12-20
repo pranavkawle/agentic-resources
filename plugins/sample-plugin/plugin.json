@@ -1,0 +1,17 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "sample-plugin",
+  "version": "1.0.0",
+  "description": "Matt Pocock's grill-me interview skill, bundled with its grilling dependency.",
+  "author": {
+    "name": "Pranav Kawle"
+  },
+  "repository": "https://github.com/pranavkawle/agentic-resources",
+  "license": "MIT",
+  "keywords": [
+    "agent-skill",
+    "planning",
+    "interview",
+    "grill-me"
+  ]
+}
