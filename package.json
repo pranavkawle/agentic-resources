@@ -1,0 +1,12 @@
+{
+  "name": "agentic-resources",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "prepare": "husky",
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
+}

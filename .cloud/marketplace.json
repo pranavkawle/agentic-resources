@@ -1,0 +1,18 @@
+{
+  "name": "agentic-resources",
+  "owner": {
+    "name": "Pranav Kawle"
+  },
+  "metadata": {
+    "description": "Cross-agent plugins for Claude Code and GitHub Copilot.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "sample-plugin",
+      "source": "./plugins/sample-plugin",
+      "description": "Matt Pocock's grill-me interview skill and its grilling dependency.",
+      "version": "1.0.0"
+    }
+  ]
+}
